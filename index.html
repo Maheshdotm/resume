@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahesh | Resume</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ---------- GLOBAL ---------- */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+display:flex;
+height:100vh;
+background:linear-gradient(135deg,#020617,#0f172a);
+color:white;
+overflow:hidden;
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar{
+width:260px;
+background:rgba(15,23,42,0.9);
+padding:30px 20px;
+box-shadow:2px 0 20px rgba(0,0,0,0.5);
+}
+
+.photo{
+width:110px;
+height:110px;
+border-radius:50%;
+object-fit:cover;
+display:block;
+margin:0 auto 15px;
+border:3px solid #00ffd5;
+box-shadow:0 0 15px #00ffd5;
+}
+.download-btn{
+    display:inline-block;
+    padding:12px 22px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.download-btn:hover{
+    background:#2e7d32;
+    transform:scale(1.05);
+}
+.profile{
+text-align:center;
+margin-bottom:40px;
+}
+
+.profile h2{
+color:#00ffd5;
+}
+
+.menu button{
+width:100%;
+background:none;
+border:none;
+color:white;
+padding:14px;
+margin:8px 0;
+text-align:left;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:.3s;
+}
+
+.menu button:hover,
+.menu button.active{
+background:#00ffd5;
+color:#020617;
+transform:translateX(5px);
+}
+
+/* ---------- CONTENT ---------- */
+.content{
+flex:1;
+padding:40px;
+overflow:auto;
+background:white;
+color:black;
+}
+
+.section{ display:none; }
+.section.active{ display:block; }
+
+/* cards */
+.card{
+background:rgba(30,41,59,0.8);
+color:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 0 15px rgba(0,255,213,0.15);
+max-width:850px;
+line-height:1.7;
+}
+
+h1{
+color:#00bfa6;
+margin-bottom:20px;
+}
+
+.profile-list{
+margin-top:15px;
+padding-left:20px;
+line-height:1.8;
+}
+
+/* skills grid */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+/* contact */
+.contact-card{
+background:#0f172a;
+padding:30px;
+border-radius:15px;
+color:white;
+max-width:500px;
+}
+
+.contact-item{
+margin-bottom:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 20px;
+background:#00ffd5;
+color:#020617;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+/* RIGHT PROFILE COLUMN */
+.profile-links{
+position:fixed;
+right:0;
+top:0;
+height:100%;
+width:220px;
+background:#020617;
+padding:20px;
+}
+
+.profile-btn{
+display:block;
+margin:10px 0;
+padding:10px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.linkedin{background:#0077b5;}
+.github{background:#24292e;}
+.hackerrank{background:#2ec866;}
+.leetcode{background:#f89f1b;}
+
+/* PDF viewer */
+.pdf-viewer{
+margin-top:20px;
+height:500px;
+border-radius:10px;
+overflow:hidden;
+}
+
+.pdf-viewer iframe{
+width:100%;
+height:100%;
+border:none;
+}
+
+.edu-btn{
+margin-right:10px;
+margin-top:10px;
+padding:10px 15px;
+border:none;
+background:#00ffd5;
+cursor:pointer;
+border-radius:6px;
+font-weight:bold;
+}
+#marksheetImage{
+transition:0.4s ease;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<div class="profile">
+<img src="profile.jpg" class="photo">
+<h2>Mahesh Musthani</h2>
+<p>BCA • Python • AI</p>
+</div>
+
+<div class="menu">
+<button class="active" onclick="show('profile',this)">Profile</button>
+<button onclick="show('education',this)">Education</button>
+<button onclick="show('skills',this)">Skills</button>
+<button onclick="show('projects',this)">Projects</button>
+<button onclick="show('contact',this)">Contact</button>
+</div>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- PROFILE -->
+<div id="profile" class="section active">
+<h1>Profile</h1>
+<div class="card">
+
+<p>
+Highly motivated BCA student passionate about AI, Python development,
+and building intelligent real-world applications.
+</p>
+
+<ul class="profile-list">
+<li>Strong programming knowledge in Python and C</li>
+<li>Experience developing AI chatbot applications</li>
+<li>Django & Flask web development experience</li>
+<li>Machine Learning fundamentals</li>
+<li>GitHub version control experience</li>
+<li>Problem solving using LeetCode & HackerRank</li>
+<li>Quick learner and adaptable to new technologies</li>
+<li>Strong communication & analytical thinking</li>
+</ul>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+<div id="education" class="section">
+<h1>Education</h1>
+
+<div class="card">BCA — Cambridge College (CGPA 9.18)</div>
+<div class="card">12th — Shri Gnanambica Jr College - 94.3%</div>
+<div class="card">10th (CBSE) — Golden Valley — 90%</div>
+
+<h3>View Marksheets</h3>
+
+<button class="edu-btn" onclick="openMarksheet('marksheets/bca.jpg')">BCA</button>
+
+<button class="edu-btn" onclick="openMarksheet('marksheets/12th.jpg')">12th</button>
+
+<button class="edu-btn" onclick="openMarksheet('marksheets/10th.jpg')">10th</button>
+<div class="pdf-viewer">
+<img id="marksheetImage" src="" style="width:100%; height:100%; object-fit:contain;">
+</div>
+
+</div>
+
+<!-- SKILLS -->
+<div id="skills" class="section">
+<h1>Technical Skills</h1>
+
+<div class="grid">
+<div class="card">AI Tools</div>
+<div class="card">Python</div>
+<div class="card">C</div>
+<div class="card">HTML, CSS</div>
+<div class="card">Django, Flask</div>
+<div class="card">GitHub</div>
+<div class="card">Machine Learning Basics</div>
+</div>
+
+</div>
+
+<!-- PROJECTS -->
+<div id="projects" class="section">
+<h1>Projects</h1>
+<div class="card">AI Chatbot Application</div>
+<div class="card">AI Krishi Connect</div>
+<div class="card">Resume Website</div>
+<div class="card">Login Page</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section">
+<h1>Contact</h1>
+
+<div class="contact-card">
+<div class="contact-item">📧 maheshmusthani@gmail.com</div>
+<div class="contact-item">📱 +91 7780330459</div>
+<div class="contact-item">📍 Bengaluru</div>
+
+<a href="resume.jpeg" download="Mahesh_Resume.jpeg" class="download-btn">
+    Download Resume
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT PROFILE COLUMN -->
+<div class="profile-links">
+<h3>My Profiles</h3>
+
+<a href="https://www.linkedin.com/in/musthani-mahesh" target="_blank" class="profile-btn linkedin">LinkedIn</a>
+<a href="https://github.com/Maheshdotm" target="_blank" class="profile-btn github">GitHub</a>
+<a href="https://www.hackerrank.com/profile/maheshmusthani" target="_blank" class="profile-btn hackerrank">HackerRank</a>
+<a href="https://leetcode.com/u/Mahaesh/" target="_blank" class="profile-btn leetcode">LeetCode</a>
+
+</div>
+
+<script>
+function show(id,btn){
+document.querySelectorAll('.section').forEach(sec=>sec.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.menu button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+
+function openMarksheet(file){
+    const img = document.getElementById("marksheetImage");
+    img.src = file;
+}
+
+// auto-load first marksheet and add error handler
+document.addEventListener('DOMContentLoaded', ()=>{
+    const img = document.getElementById("marksheetImage");
+    img.addEventListener('error', ()=>console.error('Failed to load marksheet:', img.src));
+    openMarksheet('marksheets/bca.jpg');
+});
+</script>
+
+</body>
+</html>

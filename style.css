@@ -1,0 +1,48 @@
+.photo{
+width:110px;
+height:110px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:12px;
+border:3px solid #00ffd5;
+box-shadow:0 0 15px #00ffd5;
+}
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-btn {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Individual Colors */
+.phone {
+    background: #28a745;
+}
+
+.email {
+    background: #ff5722;
+}
+
+.linkedin {
+    background: #0077b5;
+}
+
+.github {
+    background: #333;
+}
+
+/* Hover Animation */
+.contact-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    opacity: 0.9;
+}
